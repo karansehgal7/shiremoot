@@ -1,0 +1,60 @@
+Shiremoot Research Programme — Proprietary Licence
+====================================================
+
+Copyright (c) 2026 Karan Sehgal. All rights reserved.
+
+This repository is the umbrella landing page for the Shiremoot research
+programme. It contains programme-level metadata, licensing templates, and
+documentation only; it contains no source code.
+
+Each sub-product in the Shiremoot family is maintained in its own
+repository under a separate proprietary licence. See the sub-product
+repositories referenced in README.md for their specific terms.
+
+TERMS FOR THIS UMBRELLA REPOSITORY
+-----------------------------------
+
+1. Public visibility of this repository does NOT grant any licence,
+   right, or permission to use, copy, modify, distribute, sublicense,
+   or create derivative works of any part of its contents, including
+   the documentation, templates, and bibliographic data.
+
+2. The Shiremoot research programme and its sub-products are maintained
+   as public research artefacts for the following purposes only:
+
+   (a) Verification by UK endorsement bodies, including the
+       Royal Academy of Engineering (Global Talent, Route 4) and the
+       Royal Society (Global Talent), and by their appointed assessors.
+
+   (b) Verification by peer reviewers at IEEE IJCNN, IEEE TNNLS,
+       IEEE TAI, ACM FAccT, arXiv moderation, and related academic
+       venues to which papers in the programme are submitted.
+
+   (c) Verification by supervisors and evaluators of future PhD
+       applications by the author.
+
+3. The name "Shiremoot" and all Shiremoot sub-product names
+   (Shiremoot Finance, Shiremoot Regulatory, Shiremoot Fairness,
+   Shiremoot Stress, Shiremoot Cyber, Shiremoot Treasury,
+   Shiremoot Forecasting, Shiremoot Advisory, Shiremoot Climate,
+   Shiremoot Core, and any derivative names) are reserved by the
+   author pending UK Intellectual Property Office trade mark filing.
+
+4. All methods, systems, protocols, and architectures described in this
+   repository and in the sub-product repositories are subject to a
+   reserved patent filing path. See PATENTS.md.
+
+5. For commercial licensing, evaluation access under non-disclosure
+   agreement, or regulatory consulting engagements, contact the author
+   at K.Sehgal@kent.ac.uk.
+
+NO WARRANTY
+-----------
+
+THE CONTENT OF THIS REPOSITORY IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE CONTENT OF
+THIS REPOSITORY OR THE USE OR OTHER DEALINGS IN THE CONTENT.

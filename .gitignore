@@ -1,0 +1,35 @@
+# Shiremoot umbrella repo .gitignore
+# This repo is metadata-only; most build/runtime artefacts don't apply here,
+# but the patterns below protect against common accidental commits.
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (in case any one-off scripts get added later)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Node (in case any shields.io badge generation gets scripted)
+node_modules/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Session scratch notes (not for public repo)
+STEPS.md
