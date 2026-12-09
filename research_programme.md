@@ -141,14 +141,11 @@ A central BibTeX stub file for every paper is maintained at [`citation.bib`](cit
 
 ---
 
-## Evidence compounding — RAEng Route 4 and Royal Society Global Talent
+## Research-contribution framing
 
-The programme's design places each sub-product as an independently defensible research contribution that compounds across two parallel UK endorsement routes:
+The programme's design places each sub-product as an independently defensible research contribution. Every artefact in every sub-product repository is structured as sole-independent-contribution research — external pull requests on core modules are not accepted; contributions to tests, documentation, and scripts may be accepted at the discretion of the maintainer under a signed Contributor Licence Agreement.
 
-- **Royal Academy of Engineering — Global Talent, Route 4** (application URN2026RAE0351, currently under evaluation). The applied-engineering framing — reference implementations, reproducibility artefacts, PRA-aligned regulatory evidence, continuous integration gates — maps directly to the Route 4 "exceptional promise" criteria.
-- **Royal Society — Global Talent** (parallel application in preparation). The scientific-research framing — Q-MDP mathematical foundations, bootstrap-CI falsifiable hypothesis verification, publication ladder across IEEE / ACM / Royal Society venues — maps to the "world-leading research" criteria.
-
-Every artefact in every sub-product repository is structured as sole-independent-contribution evidence. External pull requests on core modules are not accepted; contributions to tests, documentation, and scripts may be accepted at the discretion of the maintainer under a signed Contributor Licence Agreement.
+Each sub-product is intended to stand on its own at peer-reviewed venues (IEEE IJCNN, IEEE TNNLS, IEEE TAI, ACM FAccT, NeurIPS / ICML / ICLR safe-ML workshops, and related trust, safety, and governance venues), with public reproducibility artefacts to enable independent reviewer verification.
 
 ---
 

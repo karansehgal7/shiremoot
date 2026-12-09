@@ -87,14 +87,9 @@ A central BibTeX stub file for every paper in the family is maintained at [`cita
 
 ---
 
-## Programme context
+## Research-contribution framing
 
-The Shiremoot programme is sole-authored research by Karan Sehgal. Each sub-product repository is structured as sole-independent-contribution evidence — external contributions to core modules are not accepted, and each repository carries its own research-programme narrative for independent reviewer verification. The programme's public artefacts are maintained for:
-
-- **Royal Academy of Engineering — Global Talent, Route 4** (application URN2026RAE0351; currently under evaluation).
-- **Royal Society — Global Talent** (parallel application in preparation).
-- Independent verification by reviewers at IEEE IJCNN, IEEE TNNLS, IEEE TAI, ACM FAccT, and related venues.
-- Supervisor and evaluator verification for future PhD applications.
+The Shiremoot programme is sole-authored research by Karan Sehgal. Each sub-product repository is structured as a sole-independent-contribution research artefact — external contributions to core modules are not accepted, and each repository carries its own research-programme narrative for independent reviewer verification. The programme's public artefacts are maintained for independent academic verification by peer reviewers at the venues to which papers in the programme are submitted, including IEEE IJCNN, IEEE TNNLS, IEEE TAI, ACM FAccT, and related trust, safety, and governance workshops.
 
 ---
 

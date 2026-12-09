@@ -10,9 +10,8 @@
 
 This repository is maintained as a public research artefact. Its public visibility on GitHub is intended for:
 
-- Verification by UK endorsement bodies, including the Royal Academy of Engineering (Global Talent, Route 4) and the Royal Society (Global Talent), and by their appointed assessors.
 - Verification by peer reviewers at IEEE IJCNN, IEEE TNNLS, IEEE TAI, ACM FAccT, arXiv moderation, and related academic venues to which papers in the programme are submitted.
-- Verification by supervisors and evaluators of future PhD applications by the author.
+- Verification by academic supervisors, evaluators, and endorsement assessors in connection with the author's academic and research applications.
 
 **Public visibility of this repository, and of any Shiremoot sub-product repository referenced herein, does NOT grant any licence, right, or permission** to use, copy, modify, distribute, sublicense, or create derivative works of any part of the contents.
 
