@@ -33,6 +33,7 @@ The Shiremoot family comprises eight planned sub-products, each with its own rep
 | Shiremoot Advisory | `karansehgal7/shiremoot-advisory` | BoE / PRA / FCA regulatory consulting engagement framework | Multi-regime advisory surface | ⏸ Planned |
 
 **Naming convention.** Family-level members are identified as *sub-products* in this landing page. Where a Shiremoot sub-product's own methods paper introduces internal structural labels, those labels are scoped to that paper and do not propagate to the family level. For example, the Shiremoot Finance methods paper uses *Pillar A / B / C / D* to describe the four-layer gate inside the shielded controller; that usage is immutable because the paper is arXiv-committed, and it does not collide with family-level sub-product identity.
+
 A parallel programme — Shiremoot Climate — operates under the same parent brand against PRA SS3/19 (climate financial risk) and the ISSB / CSRD / TCFD disclosure frameworks. Climate planning opens after Shiremoot Regulatory ships; initial sub-products are Shiremoot Climate Core and Shiremoot Climate Scope3.
 
 ### Shared foundation
