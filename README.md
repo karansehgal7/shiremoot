@@ -23,15 +23,16 @@ The Shiremoot family comprises eight planned sub-products, each with its own rep
 
 | Sub-product | Repository | Scope | Regulatory anchor | Status |
 |---|---|---|---|---|
-| **Shiremoot Finance** | [`karansehgal7/shiremoot-finance`](https://github.com/karansehgal7/shiremoot-finance) | Pillar A — shielded Q-MDP policy control, four-layer gate, falsifiable hypothesis tests | PRA SS1/23 | ✅ **Shipped** (`v1.0.0-slice10`) |
-| Shiremoot Regulatory | `karansehgal7/shiremoot-regulatory` | Pillar B — Memory-as-a-Model distillation + deduplicated RAG + GRPO over PRA/FCA/EBA/BoE corpora | PRA FS2/24 + FCA AI principles | ⚡ **Scope session next** |
-| Shiremoot Fairness | `karansehgal7/shiremoot-fairness` | Pillar C.1 — AIF360-grade fairness audit + challenger-champion OOT validation | EU AI Act Art. 10 + FCA Consumer Duty | ⏸ Planned |
-| Shiremoot Stress | `karansehgal7/shiremoot-stress` | Pillar C.2 — conditional WGAN-GP crisis-regime stress testing | PRA SS1/23 Principle 4 + IFRS 9 | ⏸ Planned |
+| **Shiremoot Finance** | [`karansehgal7/shiremoot-finance`](https://github.com/karansehgal7/shiremoot-finance) | Shielded Q-MDP policy control, four-layer gate, falsifiable hypothesis tests | PRA SS1/23 | ✅ **Shipped** (`v1.0.0-slice10`) |
+| Shiremoot Regulatory | [`karansehgal7/shiremoot-regulatory`](https://github.com/karansehgal7/shiremoot-regulatory) | Memory-as-a-Model distillation + deduplicated RAG + GRPO over PRA/FCA/EBA/BoE corpora | PRA FS2/24 + FCA AI principles | 🟡 **Scaffold shipped** |
+| Shiremoot Fairness | `karansehgal7/shiremoot-fairness` | AIF360-grade fairness audit + challenger-champion OOT validation | EU AI Act Art. 10 + FCA Consumer Duty | ⏸ Planned |
+| Shiremoot Stress | `karansehgal7/shiremoot-stress` | Conditional WGAN-GP crisis-regime stress testing | PRA SS1/23 Principle 4 + IFRS 9 | ⏸ Planned |
 | Shiremoot Cyber | `karansehgal7/shiremoot-cyber` | CP16/22 operational resilience + sovereign open-weight distillation | PRA CP16/22 + PRA SS2/21 | ⏸ Planned |
-| Shiremoot Treasury | `karansehgal7/shiremoot-treasury` | Pillar D — FRN-mapped constrained liquidity optimisation + ACCA treasury governance | FSCS + ISA 315/540 | ⏸ Planned |
+| Shiremoot Treasury | `karansehgal7/shiremoot-treasury` | FRN-mapped constrained liquidity optimisation + ACCA treasury governance | FSCS + ISA 315/540 | ⏸ Planned |
 | Shiremoot Forecasting | `karansehgal7/shiremoot-forecasting` | Tiered time-series governance — ARIMA/SARIMA/Prophet/LSTM under SS1/23 Principles 2, 3, 4 | PRA SS1/23 time-series governance | ⏸ Planned |
 | Shiremoot Advisory | `karansehgal7/shiremoot-advisory` | BoE / PRA / FCA regulatory consulting engagement framework | Multi-regime advisory surface | ⏸ Planned |
 
+**Naming convention.** Family-level members are identified as *sub-products* in this landing page. Where a Shiremoot sub-product's own methods paper introduces internal structural labels, those labels are scoped to that paper and do not propagate to the family level. For example, the Shiremoot Finance methods paper uses *Pillar A / B / C / D* to describe the four-layer gate inside the shielded controller; that usage is immutable because the paper is arXiv-committed, and it does not collide with family-level sub-product identity.
 A parallel programme — Shiremoot Climate — operates under the same parent brand against PRA SS3/19 (climate financial risk) and the ISSB / CSRD / TCFD disclosure frameworks. Climate planning opens after Shiremoot Regulatory ships; initial sub-products are Shiremoot Climate Core and Shiremoot Climate Scope3.
 
 ### Shared foundation
